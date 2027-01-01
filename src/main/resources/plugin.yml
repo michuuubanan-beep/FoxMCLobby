@@ -1,0 +1,22 @@
+name: FoxMCLobby
+version: 1.0.0
+main: pl.foxmc.lobby.FoxMCLobbyPlugin
+api-version: '1.21'
+load: POSTWORLD
+author: FoxMC
+description: Kompletne lobby FoxMC - wyspa 3D, napis FOXMC, skin, stojacy lis, kompas i menu trybow
+
+commands:
+  lobby:
+    description: Teleportuje na lobby FoxMC
+    usage: /lobby
+    aliases: [hub, spawn]
+  foxlobby:
+    description: Zarzadzanie lobby FoxMC
+    usage: /foxlobby <build|rebuild|setspawn|reload|menu>
+    aliases: [fl, fx]
+
+permissions:
+  foxlobby.admin:
+    description: Pozwala budowac, ustawiac spawn, przeladowac config i edytowac lobby w trybie Creative
+    default: op

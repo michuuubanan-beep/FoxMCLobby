@@ -1,0 +1,133 @@
+# ==========================================================
+#   FoxMCLobby - Konfiguracja kompletnego lobby FoxMC
+#   Obsluguje gradienty MiniMessage (#FFD27D -> #FF7A00 -> #E65100)
+# ==========================================================
+
+world-name: "lobby"
+auto-build-on-first-start: true
+lobby-built: false
+build-blocks-per-tick: 3500
+teleport-on-join: true
+lobby-time: 12750
+void-y-threshold: 40
+
+spawn:
+  x: 0.5
+  y: 65.0
+  z: 38.5
+  yaw: 180.0
+  pitch: -4.0
+
+welcome:
+  title: "<bold><gradient:#FFD27D:#FF7A00:#E65100>Witamy na FoxMC</gradient></bold>"
+  subtitle: "<gradient:#FFE0A3:#FF941A>Wybierz tryb kompasem i baw się świetnie!</gradient>"
+  actionbar: "<gradient:#FFD27D:#FF7A00>» Kliknij kompas</gradient> <white>Wybierz tryb</white><gradient:#FF7A00:#E65100>, aby zacząć przygodę! «</gradient>"
+  chat-lines:
+    - ""
+    - "<gradient:#FFD27D:#FF7A00:#E65100>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</gradient>"
+    - "   <bold><gradient:#FFD27D:#FF7A00:#E65100>Witamy na FoxMC!</gradient></bold>"
+    - "   <gradient:#FFE0A3:#FF941A>Cieszymy się, że do nas dołączyłeś!</gradient>"
+    - "   <gray>Użyj kompasu</gray> <bold><gradient:#FFD27D:#FF8C00>Wybierz tryb</gradient></bold> <gray>na środku paska.</gray>"
+    - "   <gradient:#FFAA33:#FF6A00>Strona:</gradient> <white>foxmc.pl</white>  <dark_gray>|</dark_gray>  <gradient:#FFAA33:#FF6A00>Discord:</gradient> <white>dc.foxmc.pl</white>"
+    - "<gradient:#FFD27D:#FF7A00:#E65100>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</gradient>"
+    - ""
+
+compass:
+  slot: 4
+  name: "<bold><gradient:#FFD27D:#FF8C00:#E65100>Wybierz tryb</gradient></bold>"
+  lore:
+    - "<dark_gray>Menu trybów FoxMC</dark_gray>"
+    - ""
+    - "<gradient:#FFE0A3:#FF941A>Kliknij prawym przyciskiem myszy,</gradient>"
+    - "<gradient:#FF941A:#E65100>aby wybrać swój ulubiony tryb!</gradient>"
+    - ""
+    - "<gold>★</gold> <white>Kliknij, aby otworzyć!</white>"
+
+visibility-toggle:
+  enabled: true
+  slot: 6
+  shown-name: "<bold><gradient:#FFD27D:#FF8C00>Gracze:</gradient></bold> <green>Widoczni</green>"
+  hidden-name: "<bold><gradient:#FFD27D:#FF8C00>Gracze:</gradient></bold> <gray>Ukryci</gray>"
+
+bossbar:
+  enabled: true
+  interval-seconds: 6
+  messages:
+    - "<gold>★</gold> <bold><gradient:#FFD27D:#FF7A00:#E65100>Witamy na FoxMC</gradient></bold> <dark_gray>|</dark_gray> <gradient:#FFE0A3:#FF941A>Nowa edycja już trwa!</gradient> <gold>★</gold>"
+    - "<gold>★</gold> <gradient:#FFD27D:#FF8C00>Wybierz tryb kompasem na środku paska!</gradient> <gold>★</gold>"
+    - "<gold>★</gold> <gradient:#FFAA33:#FF6A00>Discord:</gradient> <white>dc.foxmc.pl</white> <dark_gray>|</dark_gray> <gradient:#FFAA33:#FF6A00>WWW:</gradient> <white>foxmc.pl</white> <gold>★</gold>"
+
+scoreboard:
+  enabled: true
+  title: "<bold><gradient:#FFD27D:#FF7A00:#E65100>  FOXMC  </gradient></bold>"
+  sector: "LOBBY_1"
+  website: "foxmc.pl"
+  discord: "dc.foxmc.pl"
+  default-rank: "<gradient:#FFCC80:#FF8C00>Gracz</gradient>"
+  op-rank: "<bold><gradient:#FFD27D:#FF6A00:#E65100>Właściciel</gradient></bold>"
+
+gui:
+  title: "<bold><gradient:#FFD27D:#FF7A00:#E65100>TRYBY</gradient></bold> <dark_gray>•</dark_gray> <gradient:#FFC966:#FF8C00>FOXMC</gradient>"
+  size: 54
+  modes:
+    skyprac:
+      slot: 20
+      material: "ELYTRA"
+      name: "<bold><gradient:#FFD27D:#FF7A00:#E65100>MINESTAR SKYPRAC</gradient></bold>"
+      version: "1.18.2-1.21.4"
+      recommended-version: "1.21.4"
+      # Typ akcji: command | world | bungee | none
+      # Przyklad dla swiata Multiverse: action-type: "world", action-value: "skypvp"
+      # Przyklad dla komendy gracza:     action-type: "command", action-value: "warp skypvp"
+      # Przyklad dla sieci proxy:        action-type: "bungee", action-value: "skyprac"
+      action-type: "none"
+      action-value: "skyprac"
+      world-count-name: ""
+      lore:
+        - ""
+        - "<gold>★</gold> <dark_gray>‖</dark_gray> <gradient:#FFE0A3:#FF941A>Wersja:</gradient> <white>{version}</white>"
+        - "<gold>★</gold> <dark_gray>‖</dark_gray> <gradient:#FFE0A3:#FF941A>Zalecana Wersja:</gradient> <gradient:#FFD27D:#FF8C00>{recommended}</gradient>"
+        - "<gold>★</gold> <dark_gray>‖</dark_gray> <gradient:#FFE0A3:#FF941A>Osoby:</gradient> <white>{players} osób</white>"
+        - ""
+        - "<bold><gradient:#FFD27D:#FF8C00:#E65100>Kliknij, aby dołączyć na tryb!</gradient></bold>"
+    boxpvp:
+      slot: 24
+      material: "NETHERITE_SWORD"
+      name: "<bold><gradient:#FFD27D:#FF7A00:#E65100>ANARCHIA BOXPVP</gradient></bold>"
+      version: "1.18.2-1.21.4"
+      recommended-version: "1.21.4"
+      action-type: "none"
+      action-value: "boxpvp"
+      world-count-name: ""
+      lore:
+        - ""
+        - "<gold>★</gold> <dark_gray>‖</dark_gray> <gradient:#FFE0A3:#FF941A>Wersja:</gradient> <white>{version}</white>"
+        - "<gold>★</gold> <dark_gray>‖</dark_gray> <gradient:#FFE0A3:#FF941A>Zalecana Wersja:</gradient> <gradient:#FFD27D:#FF8C00>{recommended}</gradient>"
+        - "<gold>★</gold> <dark_gray>‖</dark_gray> <gradient:#FFE0A3:#FF941A>Osoby:</gradient> <white>{players} osób</white>"
+        - ""
+        - "<bold><gradient:#FFD27D:#FF8C00:#E65100>Kliknij, aby dołączyć na tryb!</gradient></bold>"
+    soon:
+      slot: 22
+      material: "LANTERN"
+      name: "<bold><gradient:#FFD27D:#FF8C00>FOXMC • INFO</gradient></bold>"
+      version: "1.21.4"
+      recommended-version: "1.21.4"
+      action-type: "info"
+      action-value: ""
+      world-count-name: ""
+      lore:
+        - ""
+        - "<gradient:#FFE0A3:#FF941A>Kolejne tryby już wkrótce!</gradient>"
+        - "<gray>Dołącz na naszego Discorda:</gray>"
+        - "<gradient:#FFD27D:#FF7A00>dc.foxmc.pl</gradient>"
+        - ""
+
+messages:
+  prefix: "<bold><gradient:#FFD27D:#FF7A00:#E65100>FoxMC</gradient></bold> <dark_gray>»</dark_gray> "
+  mode-not-configured: "<gradient:#FFE0A3:#FF941A>Ten tryb nie jest jeszcze podpięty! Ustaw jego świat lub komendę w</gradient> <white>plugins/FoxMCLobby/config.yml</white><gradient:#FF941A:#E65100>.</gradient>"
+  world-missing: "<red>Nie znaleziono świata:</red> <white>{world}</white>"
+  teleported: "<gradient:#FFE0A3:#FF941A>Przeteleportowano na lobby</gradient> <bold><gradient:#FFD27D:#FF7A00:#E65100>FoxMC</gradient></bold><gradient:#FF941A:#E65100>!</gradient>"
+  spawn-set: "<gradient:#FFE0A3:#FF941A>Ustawiono nowy punkt spawnu lobby FoxMC!</gradient>"
+  reloaded: "<gradient:#FFE0A3:#FF941A>Przeładowano konfigurację FoxMCLobby!</gradient>"
+  no-permission: "<red>Nie masz uprawnień do tej komendy.</red>"
+  void-rescue: "<gradient:#FFD27D:#FF8C00>Spadłeś poza wyspę — wróciłeś na spawn FoxMC!</gradient>"
